@@ -1,0 +1,14 @@
+# Visual Studio : fichiers générés et locaux
+bin/
+obj/
+.vs/
+packages/
+*.user
+*.suo
+*.cache
+
+# Outils locaux
+.claude/
+
+# Image de modèle externe non utilisée par le projet
+modele-logo-football_*.jpg
